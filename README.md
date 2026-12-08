@@ -1,80 +1,46 @@
-# 🐱‍👤Davi Artur
-**`Desenvolvedor `**
+# Olá, eu sou o Davi Artur 👋
 
+**Quality Engineering (QE) e QA em formação @ Accenture** | Graduando em Análise e Desenvolvimento de Sistemas (Estácio)
 
-# DAVI ARTUR SILVA SOUSA
+Uno minha base em desenvolvimento Back-end (**JavaScript, TypeScript, Node.js e Python**) às práticas modernas de Engenharia de Qualidade para construir software confiável, testável e bem documentado desde as primeiras etapas do ciclo de desenvolvimento (**Shift-Left**).
 
+---
 
-Recife – PE | (81) 99219-2077  
+### 🎯 Foco Atual e Capacitação
+- 🚀 Participante da **Academia de Quality Engineering (QE) — Accenture** (Dez/2026 – Jan/2027)
+- 🧪 **Qualidade e Testes:** Fundamentos de QA/QE, BDD (Gherkin), Testes de API REST, Automação E2E com Playwright e Tricentis Tosca
+- ⚙️ **Desenvolvimento e Automação:** Criação de APIs, persistência em banco de dados e scripts de automação
 
-## RESUMO PROFISSIONAL
+---
 
-Estudante de Análise e Desenvolvimento de Sistemas na Estácio, com conhecimentos em HTML, CSS, JavaScript e Python, e em processo de aprimoramento em React, Node.js e bancos de dados. Tenho interesse no desenvolvimento de aplicações web, na resolução de problemas e na criação de soluções práticas por meio da programação.
+### 🛠️ Stack Técnica e Ferramentas
 
-Utilizo ferramentas de inteligência artificial (IA) como apoio aos estudos, à pesquisa, à compreensão de conceitos e à otimização de tarefas durante o desenvolvimento. Busco combinar esses recursos com o aprendizado dos fundamentos técnicos, valorizando a qualidade do código, a organização, a documentação e as boas práticas de desenvolvimento.
+**Qualidade e Automação**
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Cucumber](https://img.shields.io/badge/BDD%20%2F%20Gherkin-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
+![Postman](https://img.shields.io/badge/API%20Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-Procuro uma oportunidade de estágio ou entrada na área de desenvolvimento para aplicar meus conhecimentos, adquirir experiência prática e evoluir continuamente como profissional de tecnologia.
+**Linguagens e Back-end**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-## COMPETÊNCIAS TÉCNICAS
+**Dados, Versionamento e Infra**
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-- **Linguagens e tecnologias web:** HTML, CSS e JavaScript.
-- **Programação:** Python.
-- **Desenvolvimento web:** React e Node.js.
-- **Bancos de dados:** conceitos de bancos de dados relacionais e SQL.
-- **Versionamento e organização:** Git e GitHub.
-- **Inteligência artificial e produtividade:** utilização de ferramentas de IA para apoiar pesquisas, aprendizado, compreensão de código e resolução de problemas.
-- **Documentação:** valorização de READMEs claros, organização de repositórios e instruções de execução.
+---
 
-## EXPERIÊNCIA PROFISSIONAL
+### 📌 Projetos em Destaque
+- **Suíte de Testes e Automação (Academia QE):** Repositórios práticos aplicando BDD (Gherkin), validação de APIs REST e automação E2E com Playwright.
+- **Sistemas Back-end e Persistência:** Aplicações estruturadas em Node.js/TypeScript com regras de negócio, integração com bancos de dados e documentação clara.
+- **Integrações com APIs e Scripts Python:** Ferramentas de automação e consumo de APIs externas (incluindo IA generativa).
 
-**Consultor de Vendas – Administrativo**  
-Outubro de 2025 – Maio de 2026
+---
 
-- Atualização de planilhas e sistemas internos, contribuindo para a organização das informações.
-- Organização e digitalização de documentos e arquivos.
-- Apoio a rotinas administrativas e controles operacionais.
-- Atendimento ao público e comunicação entre setores.
-- Operação e acompanhamento de equipamentos de sistema tintométrico.
-
-## FORMAÇÃO ACADÊMICA
-
-**Análise e Desenvolvimento de Sistemas — Estácio**  
-Cursando — 2º período.
-
-**Ensino Médio Completo — ETE Porto Digital**  
-Conclusão: 2018.
-
-## COMPETÊNCIAS COMPORTAMENTAIS
-
-Pensamento analítico • Organização • Resolução de problemas • Proatividade • Aprendizado contínuo • Atenção aos detalhes • Trabalho em equipe • Adaptabilidade.
-
-## IDIOMAS
-
-**Inglês:** Intermediário.
-
-
- 
-## ✉ Contato
-<div style="display: inline_block">
-    <a href="https://www.linkedin.com/in/daviartur/" 
-        target="_blank">
-      <img src="https://img.shields.io/badge/Linkedin-1D5DEC?style=for-the-badge&logo=Linkedin&logoColor=white"/>
-    </a>
-    <a href="mailto:contact.daviarturss27@gmail.com" 
-    target="_blank">
-      <img src="https://img.shields.io/badge/Gmail-f00?style=for-the-badge&logo=Gmail&logoColor=white"/>
-    </a>
-</div>
-<br>
-<br>
-
-
-
-### 📊 Stats
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=daviarturss&theme=cobalt&custom_title=Tecnologias&langs_count=5)
-
-
-
-
-
+### 📫 Onde me encontrar
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daviartur/)
+[![Gmail](https://img.shields.io/badge/daviarturss27@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daviarturss27@gmail.com)
