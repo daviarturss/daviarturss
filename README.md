@@ -17,7 +17,6 @@ Uno minha base em desenvolvimento Back-end (**JavaScript, TypeScript, Node.js e 
 
 **Qualidade e Automação**
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Cucumber](https://img.shields.io/badge/BDD%20%2F%20Gherkin-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
 ![Postman](https://img.shields.io/badge/API%20Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 **Linguagens e Back-end**
@@ -43,4 +42,4 @@ Uno minha base em desenvolvimento Back-end (**JavaScript, TypeScript, Node.js e 
 
 ### 📫 Onde me encontrar
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daviartur/)
-[![Gmail](https://img.shields.io/badge/daviarturss27@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daviarturss27@gmail.com)
+
